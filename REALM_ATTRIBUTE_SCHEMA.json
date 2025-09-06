@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "patternProperties": {
+      "^.*$": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": ["add", "sub", "mul", "div", "set"]
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["base", "bonus"]
+          },
+          "valueType": {
+            "type": "string",
+            "enum": ["flat", "percent"]
+          },
+          "value": {
+            "oneOf": [
+              { "type": "number" },
+              {
+                "type": "string",
+                "pattern": "^-?\\d+(\\.\\d+)?$"
+              }
+            ]
+          }
+        },
+        "required": ["type", "kind", "valueType", "value"],
+        "additionalProperties": false
+      }
+    },
+    "additionalProperties": false
+  }
+}

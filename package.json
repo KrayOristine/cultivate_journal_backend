@@ -1,0 +1,34 @@
+{
+  "name": "tu-tien-ky-server",
+  "version": "1.0.0",
+  "description": "Server for Tu Tiên Ký game",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@cacheable/memory": "^1.0.1",
+    "@fastify/cors": "^11.1.0",
+    "@fastify/websocket": "^11.2.0",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "fastify": "^5.5.0",
+    "jsonwebtoken": "^9.0.2",
+    "postgres": "^3.4.7",
+    "ws": "^8.18.3",
+    "xxhash-wasm": "^1.1.0"
+  },
+  "devDependencies": {
+    "@types/body-parser": "^1.19.6",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "bufferutil": "^4.0.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
